@@ -1,0 +1,30 @@
+Material tap recordings and foley
+
+Kenney, Impact Sounds (CC0 1.0)
+https://kenney.nl/assets/impact-sounds
+Wood: impactWood_medium_000, impactWood_light_002
+Glass: impactGlass_light_001, impactGlass_light_003
+Ceramic: impactPlate_light_000, impactPlate_light_002
+Stone: impactGeneric_light_001, impactGeneric_light_002
+Dough: impactSoft_medium_000, impactSoft_medium_002 (low-pass filtered)
+Leaves: footstep_grass_002, footstep_grass_003 (high-pass filtered rustles)
+
+Kenney, RPG Audio (CC0 1.0)
+https://kenney.nl/assets/rpg-audio
+Cookware: metalPot1, metalPot2
+Paper: bookFlip1, bookFlip2
+Fabric: cloth1, cloth2
+
+Kenney, Casino Audio (CC0 1.0)
+https://kenney.nl/assets/casino-audio
+Grain: dice-shake-1, dice-shake-3 (short high-passed rattle excerpts)
+CC0 license: https://creativecommons.org/publicdomain/zero/1.0/
+
+Vinrax, Water sounds (CC BY 3.0)
+https://opengameart.org/content/water-sounds
+https://opengameart.org/users/vinrax
+License: https://creativecommons.org/licenses/by/3.0/
+Two short excerpts from the original microphone recording were cropped, downmixed,
+resampled, level matched, and faded for the water taps.
+
+All clips were edited and combined into the local mono file material-taps.wav.

@@ -1,0 +1,4 @@
+饺子立体书
+原创场景设计、交互和程序的权利由相应权利人保留。
+各文学选段版权归作者及相应权利人所有。第三方素材按各自许可使用，字体、音效与 Three.js 的许可和署名见 licenses 文件夹。
+墙面和地面使用 ambientCG 的 CC0 材质。https://ambientcg.com/license

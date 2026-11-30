@@ -1,0 +1,33 @@
+Field recordings used in the four rooms
+
+All six source recordings are available under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+garden.mp3
+“forest swirling birds, crickets” — gn0mepl
+https://freesound.org/people/gn0mepl/sounds/401933/
+
+stove.mp3
+“Silencyo_CC_Fire in Fireplace_Close Up_Reverberant2.aif” — silencyo
+https://freesound.org/people/silencyo/sounds/81801/
+“Winter Wind.wav” — a23spyro
+https://freesound.org/people/a23spyro/sounds/329002/
+
+rain.mp3
+“Forest cabin summer rain 1” — giddster
+https://freesound.org/people/giddster/sounds/719062/
+
+sea.mp3
+“Binaural Beach Waves 4.wav” — Benbojangles
+https://freesound.org/people/Benbojangles/sounds/457149/
+
+gull.mp3
+“Seagull single call” — steaq
+https://freesound.org/people/steaq/sounds/263786/
+
+The excerpts were trimmed, level matched, gently high-pass filtered and encoded to MP3 for this book. The four ambience beds use crossfaded seams. The short instrumental motifs are generated locally by the website.
+
+type-key.wav
+“Typewriter - single key - type 2.wav” by yottasounds, CC0 1.0.
+https://freesound.org/people/yottasounds/sounds/380137/
+The mechanical keystroke was cropped, filtered and softly faded. A light spectral noise reduction was applied to the environment recordings and the material tap samples.
