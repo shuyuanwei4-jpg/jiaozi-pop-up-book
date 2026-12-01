@@ -28,3 +28,6 @@ Two short excerpts from the original microphone recording were cropped, downmixe
 resampled, level matched, and faded for the water taps.
 
 All clips were edited and combined into the local mono file material-taps.wav.
+
+The cooking loop ../simmer.wav layers filtered fragments of Vinrax's water
+recording with synthesized bubble pops. Mixed and edited for this book.
